@@ -24,7 +24,7 @@ The SimpleLogin and Proton Pass Lifetime deal will be available until December 3
 
 
 {{< rawhtml >}}
-<a class="btn btn-primary mb-4" href="https://proton.me/pass/black-friday">Get SimpleLogin and Pass Lifetime</a>
+<a class="btn btn-primary mb-4" href="http://account.proton.me/pass/signup?plan=passlifetime2024&currency=USD">Get SimpleLogin and Pass Lifetime</a>
 {{< /rawhtml >}}
 
 
