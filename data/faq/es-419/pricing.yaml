@@ -41,11 +41,7 @@
 
       Puede encontrar más información en <a href="https://paddle.com/support/which-payment-methods-do-you-support/">métodos
       de pago admitidos por Paddle</a>. <br>
-      Para las criptomonedas, usamos <a href="https://commerce.coinbase.com">Coinbase
-      Commerce</a> que actualmente admite Bitcoin, Bitcoin Cash, Dai, Ethereum, Litecoin
-      y USD Coin. En el futuro, también apoyaremos a Monero. Mientras tanto, envíenos
-      un correo electrónico a <a href="mailto:simplelogin@support.proton.me">simplelogin@support.proton.me</a>
-      si desea usar esta criptomoneda.
+      Para los pagos con criptomonedas trabajamos con <a href="https://proxysto.re/en/index.html">ProxyStore</a>, que acepta, entre otras, Bitcoin y Monero.
   - question: '¿Cuentan con política de reembolso?'
     answer: No, no tenemos una política de reembolso porque SimpleLogin tiene un periodo
       de prueba donde puede probar todas funciones premium.

@@ -40,11 +40,7 @@
 
       Mer informasjon finnes på <a href="https://paddle.com/support/which-payment-methods-do-you-support/">Betalingsmåter
       som støttes av Paddle</a><br>
-      For kryptovaluta bruker vi <a href="https://commerce.coinbase.com">Coinbase
-      Commerce</a> som på nåværende tidspunkt støtter Bitcoin, Bitcoin Cash, Dai,
-      Ethereum, Litecoin og USD Coin. I fremtiden kommer vi også til å støtte Monero.
-      I mellomtiden kan du sende oss en e-post på <a href="mailto:simplelogin@support.proton.me">simplelogin@support.proton.me</a>
-      hvis du vil bruke denne kryptovalutaen.
+      For betaling med kryptovaluta samarbeider vi med <a href="https://proxysto.re/en/index.html">ProxyStore</a>, som blant annet støtter Bitcoin og Monero.
   - question: Har dere en refusjonspolicy?
     answer: Nei, vi har ingen refusjonspolicy fordi SimpleLogin har en prøveperiode
       hvor du kan prøve alle premiumfunksjoner.
