@@ -39,10 +39,7 @@
 
       Viac informácií nájdete na stránke o <a href="https://paddle.com/support/which-payment-methods-do-you-support/">podporovaných
       platobných metódach Paddle</a>. <br>
-      Pre kryptomeny používame <a href="https://commerce.coinbase.com">Coinbase Commerce</a>,
-      ktorá v súčasnosti podporuje Bitcoin, Bitcoin Cash, Dai, Ethereum, Litecoin
-      a USD Coin. V budúcnosti sa chystáme podporovať aj Monero. Ak do tej doby chcete
-      túto kryptomenu používať, pošlite nám email na adresu <a href="mailto:simplelogin@support.proton.me">simplelogin@support.proton.me</a>.
+      Pri platbách kryptomenami spolupracujeme so službou <a href="https://proxysto.re/en/index.html">ProxyStore</a>, ktorá podporuje napríklad Bitcoin a Monero.
   - question: Máte pravidlá na vrátenie peňazí?
     answer: Nie, nemáme pravidlá na vrátenie peňazí, pretože SimpleLogin má skúšobné
       obdobie, počas ktorého si môžete vyskúšať všetky prémiové funkcie.

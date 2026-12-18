@@ -44,11 +44,7 @@
 
       Vous pouvez trouver plus d'informations sur la page dédiée aux <a href="https://paddle.com/support/which-payment-methods-do-you-support/">moyens
       de paiement pris en charge par Paddle</a> (en anglais). <br>
-      Pour les cryptomonnaies, nous utilisons <a href="https://www.coinbase.com/fr/commerce">Coinbase
-      Commerce</a> qui accepte Bitcoin, Bitcoin Cash, Dai, Ethereum, Litecoin et USD
-      Coin. Prochainement, nous accepterons aussi Monero, mais vous pouvez nous envoyer
-      un message à <a href="mailto:simplelogin@support.proton.me">simplelogin@support.proton.me</a>
-      si vous voulez utiliser cette cryptomonnaie.
+      Pour les paiements en cryptomonnaies, nous travaillons avec <a href="https://proxysto.re/en/index.html">ProxyStore</a>, qui accepte notamment Bitcoin et Monero.
   - question: Peut-on obtenir un remboursement ?
     answer: Non, nous ne proposons pas de remboursement parce que SimpleLogin offre
       une période d'essai au cours de laquelle vous pouvez tester toutes les fonctionnalités
